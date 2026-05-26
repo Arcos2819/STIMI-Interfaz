@@ -1,0 +1,37 @@
+.notificaciones-mark-all {
+  color: #60a5fa;
+  font-size: 13px;
+}
+
+.notificaciones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notificaciones-empty-state {
+  text-align: center;
+  padding: 40px;
+}
+
+.notificaciones-icon-wrapper {
+  margin-top: 2px;
+}
+
+.notificaciones-icon-text {
+  font-size: 16px;
+}
+
+.notificaciones-content {
+  flex: 1;
+}
+
+.notificaciones-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.notificaciones-desc {
+  line-height: 1.6;
+}

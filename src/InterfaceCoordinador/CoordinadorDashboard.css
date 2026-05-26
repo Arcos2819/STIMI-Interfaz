@@ -1,0 +1,43 @@
+.banner-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fed7aa;
+}
+
+.countdown-card-min-width {
+  min-width: 190px;
+}
+
+.urgent-icon {
+  font-size: 36px;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.urgent-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #fed7aa;
+  margin-bottom: 4px;
+}
+
+.urgent-subtitle {
+  color: #fdba74;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.stat-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}

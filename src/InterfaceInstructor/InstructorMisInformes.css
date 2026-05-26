@@ -1,0 +1,29 @@
+.misinformes-select {
+  width: 180px;
+}
+
+.misinformes-stat-card {
+  text-align: center;
+}
+
+.misinformes-stat-value {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.misinformes-empty-state {
+  text-align: center;
+  padding: 40px;
+}
+
+.misinformes-month-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.misinformes-obs-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-right: 8px;
+}

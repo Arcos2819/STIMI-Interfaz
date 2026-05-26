@@ -1,0 +1,124 @@
+.step-button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.step-number {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.format-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.flex-col-20 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gap-16 {
+  gap: 16px;
+}
+
+.flex-col-14 {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.margin-0 {
+  margin: 0;
+}
+
+.desplaz-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.gap-14 {
+  gap: 14px;
+}
+
+.flex-col-12 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.empty-folder-state {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.folder-info {
+  background: var(--bg-card2);
+  display: inline-flex;
+}
+
+.folder-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.upload-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.hidden-input {
+  display: none;
+}
+
+.file-info {
+  background: var(--bg-card2);
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.success-icon {
+  color: #4ade80;
+}
+
+.resumen-fila {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.resumen-label {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.block-center {
+  display: block;
+  margin: 0 auto;
+}

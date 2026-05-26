@@ -1,0 +1,58 @@
+.micuenta-avatar-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.micuenta-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.micuenta-avatar-info {
+  flex: 1;
+}
+
+.micuenta-avatar-name {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--text-primary);
+}
+
+.micuenta-grid-gap {
+  gap: 16px;
+}
+
+.micuenta-full-width {
+  grid-column: 1 / -1;
+}
+
+.micuenta-security-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.micuenta-security-label {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.micuenta-banner-title {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.micuenta-toast-icon {
+  color: #4ade80;
+}

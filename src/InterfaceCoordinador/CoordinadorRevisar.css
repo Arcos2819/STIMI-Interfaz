@@ -1,0 +1,49 @@
+.text-center {
+  text-align: center;
+}
+
+.count-number {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.select-width-200 {
+  width: 200px;
+}
+
+.empty-state-card {
+  text-align: center;
+  padding: 40px;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.instructor-name {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.modal-icon-success {
+  color: #4ade80;
+  font-size: 22px;
+}
+
+.text-primary-strong {
+  color: var(--text-primary);
+}
+
+.modal-icon-warning {
+  color: #fb923c;
+  font-size: 22px;
+}
+
+.textarea-min-100 {
+  min-height: 100px;
+}
+
+.toast-icon-success {
+  color: #4ade80;
+}

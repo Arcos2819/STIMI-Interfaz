@@ -1,0 +1,16 @@
+.banner-alert-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fed7aa;
+}
+
+.countdown-wrapper {
+  min-width: 180px;
+}
+
+.quick-card-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}

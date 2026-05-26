@@ -1,0 +1,47 @@
+.select-width-200 {
+  width: 200px;
+}
+
+.select-width-180 {
+  width: 180px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.stat-large-val {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.no-results-card {
+  text-align: center;
+  padding: 40px;
+}
+
+.year-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.divider {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.card-compact {
+  padding: 14px 18px;
+}
+
+.report-month {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.informe-inner-text {
+  font-size: 12px;
+}

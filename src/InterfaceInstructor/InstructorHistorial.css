@@ -1,0 +1,30 @@
+.historial-select {
+  width: 200px;
+}
+
+.historial-year-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.historial-divider {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.historial-card-padding {
+  padding: 16px 20px;
+}
+
+.historial-month-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.historial-empty-state {
+  text-align: center;
+  padding: 40px;
+}
